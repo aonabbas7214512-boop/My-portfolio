@@ -1,0 +1,24 @@
+{
+  "name": "syed-aon-abbas-portfolio",
+  "version": "1.0.0",
+  "description": "3D WebGL Interactive Portfolio Hero in Dots for Syed Aon Abbas",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/build_pointcloud.js && vite build",
+    "preview": "vite preview",
+    "build:data": "node scripts/build_pointcloud.js"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "jpeg-js": "^0.4.4",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^4.3.5",
+    "vite": "^6.0.7",
+    "vite-plugin-singlefile": "^2.1.0"
+  }
+}
